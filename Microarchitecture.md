@@ -727,27 +727,7 @@ reducing aggregation latency. These can then be read from the FTE at a
 ### Systolic Module
 
 The Systolic Array is a widely used architecture for evaluation of the
-core matrix multiplication shown in Equation
-<a href="#eq:matrix_mult" data-reference-type="ref" data-reference="eq:matrix_mult">[eq:matrix_mult]</a>.
-$$\\label{eq:matrix_mult}
-\\begin{pmatrix}
-    a\_{11} & a\_{12} & a\_{13} \\\\
-    a\_{21} & a\_{22} & a\_{23} \\\\
-    a\_{31} & a\_{32} & a\_{33}
-\\end{pmatrix}
-\\begin{pmatrix}
-    b\_{11} & b\_{12} & b\_{13} \\\\
-    b\_{21} & b\_{22} & b\_{23} \\\\
-    b\_{31} & b\_{32} & b\_{33}
-\\end{pmatrix}
-=
-\\begin{pmatrix}
-    c\_{11} & c\_{12} & c\_{13} \\\\
-    c\_{21} & c\_{22} & c\_{23} \\\\
-    c\_{31} & c\_{32} & c\_{33}
-\\end{pmatrix}$$
-
-This operation is achieved by the Systolic Module, which consists of a
+core matrix multiplication. This operation is achieved by the Systolic Module, which consists of a
 square grid of Processing Elements (PE). Each PE consists of a
 Multiply-Accumulate (MAC) unit, which takes input features from North
 and West PEs. Additionally, the incoming features are propagated
